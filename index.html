@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2022 中药实验考试 · 答案版</title>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f4f1ea;color:#23262a;
+ font:15px/1.8 "Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;
+ font-feature-settings:"kern" 1;}
+.wrap{max-width:880px;margin:0 auto;padding:52px 26px 90px}
+header{padding:0 2px 22px}
+.kicker{font-size:11.5px;letter-spacing:.34em;color:#a08a6a;text-transform:uppercase}
+h1{font:600 33px/1.25 "Source Han Serif SC","Noto Serif SC","Songti SC",SimSun,serif;
+ letter-spacing:.07em;margin:10px 0 10px}
+h1 em{font-style:normal;color:#8a2c2c}
+.sub{color:#6f6a62;font-size:13px;letter-spacing:.03em;margin:0}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:26px 0 6px}
+nav a{display:block;padding:5px 10px;font-size:12.5px;color:#5d564d;text-decoration:none;
+ background:#fffdf8;border-radius:3px;box-shadow:0 1px 1px rgba(80,60,30,.07);letter-spacing:.02em}
+nav a:hover{color:#8a2c2c;box-shadow:0 1px 3px rgba(138,44,44,.22)}
+section.card{background:#fffdf9;border-radius:7px;padding:26px 30px 24px;margin:20px 0;
+ box-shadow:0 1px 2px rgba(60,45,25,.05),0 14px 34px -26px rgba(60,45,25,.5)}
+.paper-head{display:flex;align-items:baseline;gap:14px;padding-bottom:11px;margin-bottom:4px;
+ border-bottom:1px solid #ebe3d4}
+.paper-head .no{font:700 12px/1 ui-monospace,Consolas,monospace;color:#b7a487;letter-spacing:.16em}
+.paper-head h2{font:600 22px/1.2 "Source Han Serif SC","Songti SC",SimSun,serif;margin:0;letter-spacing:.1em}
+h3.q{font-size:12.5px;letter-spacing:.16em;color:#8a2c2c;font-weight:600;margin:22px 0 6px}
+ul.opts{list-style:none;margin:0;padding:0}
+ul.opts li{display:grid;grid-template-columns:1fr auto;gap:4px 18px;padding:9px 0;
+ border-bottom:1px dashed #efe8db}
+ul.opts li:last-child{border-bottom:0}
+.qtext{color:#3a3d42}
+.ans{font:600 15px/1.5 "Source Han Serif SC","Songti SC",SimSun,serif;color:#8a2c2c;white-space:nowrap}
+.ans b{font-family:ui-monospace,Consolas,monospace;font-size:14px;letter-spacing:.06em}
+.why{grid-column:1/-1;color:#857c70;font-size:12.5px;line-height:1.65}
+.herbs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.herb{background:#faf6ee;border-left:3px solid #d8c8a8;border-radius:3px;padding:13px 15px 14px}
+.herb .n{font:17px/1.3 "KaiTi","STKaiti","Kaiti SC",serif;letter-spacing:.04em}
+.herb p{margin:7px 0 0;font-size:12.8px;line-height:1.7;color:#5c5750}
+.tag{display:inline-block;margin-left:9px;padding:1px 8px;border-radius:2px;font-size:11.5px;
+ font-family:"Microsoft YaHei",sans-serif;letter-spacing:.06em;vertical-align:2px}
+.t-xian{background:#f2e4d3;color:#7a4a24}
+.t-hou{background:#dfeae7;color:#2c5b54}
+.t-bao{background:#e8e3f0;color:#5c4d80}
+.t-ling{background:#f5ecd4;color:#7d611c}
+.t-yang{background:#f4dddb;color:#8a2c2c}
+.t-chong{background:#e0eaf4;color:#37567a}
+.t-dai{background:#e7edd9;color:#55663a}
+.t-pao{background:#efe0ea;color:#6f4262}
+.t-chang{background:#ece8e0;color:#6b655c}
+.tips{margin:0;padding:0 0 0 2px;list-style:none;counter-reset:s}
+.tips li{counter-increment:s;position:relative;padding:7px 0 7px 30px;font-size:13.5px;
+ border-bottom:1px dashed #efe8db}
+.tips li:last-child{border-bottom:0}
+.tips li::before{content:counter(s);position:absolute;left:0;top:11px;width:19px;height:19px;
+ border-radius:50%;background:#efe6d4;color:#8a6a34;font:600 11px/19px ui-monospace,Consolas,monospace;
+ text-align:center}
+table.rule{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
+table.rule th{text-align:left;font-weight:600;color:#8a6a34;font-size:12px;letter-spacing:.1em;
+ padding:0 10px 7px 0;border-bottom:1px solid #e6ddc9}
+table.rule td{padding:8px 10px 8px 0;border-bottom:1px dashed #efe8db;vertical-align:top;color:#4b4e52}
+table.rule td:first-child{width:38%;color:#5c4d80;font-weight:600;white-space:nowrap}
+table.rule tr:last-child td{border-bottom:0}
+footer{margin-top:34px;color:#9b9488;font-size:12px;padding:0 2px}
+.note{font-size:12.5px;color:#857c70;margin:10px 0 0;padding-left:2px}
+@media (max-width:720px){
+ .wrap{padding:34px 15px 60px}
+ h1{font-size:26px}
+ section.card{padding:20px 18px}
+ .herbs{grid-template-columns:1fr}
+ .ans{white-space:normal}
+}
+@media print{
+ body{background:#fff;font-size:10.5pt}
+ .wrap{max-width:none;padding:0}
+ nav{display:none}
+ section.card{box-shadow:none;background:#fff;padding:6mm 0 4mm;margin:0;border-radius:0;
+  border-top:1px solid #ddd;break-inside:avoid}
+ .herbs{gap:6px}
+ .herb{background:#faf8f3}
+ header{padding-bottom:4mm}
+ footer{display:none}
+}
+@page{size:A4;margin:14mm 15mm}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="kicker">2022 · 中药学实验</div>
+<h1>中药实验考试 <em>答案版</em></h1>
+<p class="sub">20 份试卷 · 第二题（选择题 20 分）、第三题（中药煎煮 50 分）答案。第一题凭饮片实物辨认，不列。</p>
+</header>
+<nav><a href="#p1">试卷一</a><a href="#p2">试卷二</a><a href="#p3">试卷三</a><a href="#p4">试卷四</a><a href="#p5">试卷五</a><a href="#p6">试卷六</a><a href="#p7">试卷七</a><a href="#p8">试卷八</a><a href="#p9">试卷九</a><a href="#p10">试卷十</a><a href="#p11">试卷十一</a><a href="#p12">试卷十二</a><a href="#p13">试卷十三</a><a href="#p14">试卷十四</a><a href="#p15">试卷十五</a><a href="#p16">试卷十六</a><a href="#p17">试卷十七</a><a href="#p18">试卷十八</a><a href="#p19">试卷十九</a><a href="#p20">试卷二十</a></nav>
+
+<section class="card" id="common">
+<div class="paper-head"><span class="no">GENERAL</span><h2>第三题通用答法</h2></div>
+<p class="note">每份试卷第三题除写出四味药的特殊煎法外，还要答出器具、用水、火候、时间这几项，以下六条可原样套用。</p>
+<ol class="tips">
+<li><b>器具</b>　选用砂锅、瓦罐、搪瓷或玻璃器皿；忌用铁、铜、铝器，以免与药中成分起化学反应。</li>
+<li><b>用水</b>　洁净冷水，不用开水或热水浸泡；先浸泡 20～30 分钟，水量高出药面 2～3 cm（约为药量的 5～6 倍），二煎水量酌减。</li>
+<li><b>火候</b>　武火（大火）煮沸，沸后转文火（小火）保持微沸，防溢锅、防煎干；煎时不宜频频揭盖。</li>
+<li><b>时间</b>　解表药头煎 10～15 分钟；一般药头煎 20～25 分钟、二煎 15～20 分钟；滋补药头煎 30～40 分钟、二煎 20～30 分钟。</li>
+<li><b>煎次与服法</b>　一般煎 2 次，两煎药液混合后分 2～3 次温服，总量约 200～300 mL。</li>
+<li><b>特殊处理的顺序</b>　先煎 → 后下 → 包煎 → 另煎／烊化／冲服（兑入）→ 煎汤代水。答题时先叙通用法，再逐味点明其特殊法及理由。</li>
+</ol>
+</section>
+
+<section class="card">
+<div class="paper-head"><span class="no">RULES</span><h2>特殊煎法归类</h2></div>
+<table class="rule">
+<thead><tr><th>类别</th><th>适用与处理</th></tr></thead>
+<tbody>
+<tr><td>先煎</td><td>矿物、贝壳、甲壳、角甲类（牡蛎、石决明、龙骨、磁石、代赭石、珍珠母、瓦楞子、鳖甲、龟甲、寒水石）质坚难溶，打碎先煎 20～30 分钟；有毒药（川乌、草乌、附子、附片）须先煎久煎半小时至一小时以上，以口尝无麻舌感为度。</td></tr>
+<tr><td>后下</td><td>花叶类及含挥发油的芳香药（薄荷、砂仁、白豆蔻、木香、檀香），泻下药（大黄取攻下、番泻叶），久煎失效的钩藤、杏仁：在他药煎好前 5～10 分钟投入。</td></tr>
+<tr><td>包煎</td><td>粉末（滑石粉、蒲黄）、细小种子（葶苈子、车前子）、孢子（海金沙）、带绒毛（辛夷、旋复花）、黏性大或易糊锅（蚕沙、五灵脂）：纱布包好再煎。</td></tr>
+<tr><td>另煎</td><td>贵重细料（人参、西洋参、鹿茸、羚羊角、虫草）：另器单煎或隔水炖，取汁兑入药液。</td></tr>
+<tr><td>烊化</td><td>胶类（阿胶、鹿角胶、龟甲胶）：开水或黄酒炖化，兑入煎好的药液中服，不与他药同煎。</td></tr>
+<tr><td>冲服</td><td>液体、树脂、易溶矿物、贵重粉末（竹沥、蜂蜜、芒硝、麝香、三七粉、鹿茸粉、羚羊角粉）：不入煎，用药液或温开水冲（溶）服。</td></tr>
+<tr><td>煎汤代水</td><td>泥土类及用量大的草药（灶心土、玉米须）：先煎取上清液，再用此液煎他药。</td></tr>
+<tr><td>泡服</td><td>番泻叶、胖大海：开水泡服，或煎时后下，久煎则力减。</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="card" id="p1">
+<div class="paper-head"><span class="no">PAPER 01</span><h2>试卷一</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 防风与羌活均具有的功效是</span><span class="ans"><b>B</b>　胜湿止痛</span><span class="why">防风祛风解表、胜湿止痛、止痉；羌活解表散寒、祛风胜湿止痛，二药同能胜湿止痛。</span></li>
+<li><span class="qtext">2. 麻黄与香薷均具有的功效是</span><span class="ans"><b>A</b>　利水消肿</span><span class="why">麻黄宣肺平喘、利水消肿；香薷化湿和中、利水消肿。</span></li>
+<li><span class="qtext">3. 治疗脾虚水肿，应选用的药物是</span><span class="ans"><b>B</b>　白术</span><span class="why">白术健脾益气、燥湿利水，为治脾虚水肿要药。</span></li>
+<li><span class="qtext">4. 治疗心气虚、脉结代，应选用的药物是</span><span class="ans"><b>E</b>　甘草</span><span class="why">炙甘草益气复脉，为炙甘草汤主药。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">薄荷<span class="tag t-hou">后下</span></div><p>含挥发油（薄荷脑、薄荷酮），久煎则挥发失效。其他药煎好前 5～10 分钟投入，稍煎即可；亦可单包后入。</p></div>
+<div class="herb"><div class="n">川乌<span class="tag t-xian">先煎</span></div><p>大毒（乌头碱）。打碎先煎 0.5～1 小时，以口尝无麻舌感为度；忌与半夏、瓜蒌、贝母、白蔹、白及同用。</p></div>
+<div class="herb"><div class="n">蚕沙<span class="tag t-bao">包煎</span></div><p>为蚕的粪便，质轻易浮、易糊锅。布包后煎，防药液浑浊、入口呛喉。</p></div>
+<div class="herb"><div class="n">麝香<span class="tag t-chong">冲服</span></div><p>芳香走窜、价昂，不入煎剂。研末每次 0.03～0.1 g，以药液或温开水冲服。</p></div>
+</div>
+</section>
+<section class="card" id="p2">
+<div class="paper-head"><span class="no">PAPER 02</span><h2>试卷二</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 细辛善于治疗的是</span><span class="ans"><b>E</b>　少阴头痛</span><span class="why">细辛归肺、肾经，善治少阴头痛。</span></li>
+<li><span class="qtext">2. 白芷善于治疗的是</span><span class="ans"><b>B</b>　阳明头痛</span><span class="why">白芷入阳明经，善治前额、眉棱骨痛。</span></li>
+<li><span class="qtext">3. 柴胡善于治疗的是</span><span class="ans"><b>C</b>　少阳头痛</span><span class="why">柴胡入少阳经，治少阳头痛、寒热往来。</span></li>
+<li><span class="qtext">4. 羌活善于治疗的是</span><span class="ans"><b>A</b>　太阳头痛</span><span class="why">羌活入太阳经，善治后头连项背痛。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">阿胶<span class="tag t-yang">烊化</span></div><p>胶质黏腻，同煎易粘锅焦化并粘附他药。单用开水或黄酒隔水炖化，兑入煎好的药液中服。</p></div>
+<div class="herb"><div class="n">大黄<span class="tag t-hou">后下</span></div><p>泻下成分久煎被破坏。取攻下时于他药煎好前 5～10 分钟投入；若欲缓和泻下，则与他药同煎久煎。</p></div>
+<div class="herb"><div class="n">辛夷<span class="tag t-bao">包煎</span></div><p>表面密被绒毛，直接煎服易刺激咽喉作咳。布包后入煎。</p></div>
+<div class="herb"><div class="n">灶心土<span class="tag t-dai">煎汤代水</span></div><p>土类药。先煎 30 分钟，沉淀取上清液，再以清液代水煎他药。</p></div>
+</div>
+</section>
+<section class="card" id="p3">
+<div class="paper-head"><span class="no">PAPER 03</span><h2>试卷三</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 治疗外感风热，项背强痛者</span><span class="ans"><b>A</b>　葛根</span><span class="why">葛根解肌退热，为治项背强痛要药。</span></li>
+<li><span class="qtext">2. 治疗外感风热，目赤肿痛者</span><span class="ans"><b>D</b>　菊花</span><span class="why">菊花疏散风热、清肝明目。</span></li>
+<li><span class="qtext">3. 治疗伤寒邪在少阳，寒热往来者</span><span class="ans"><b>C</b>　柴胡</span><span class="why">柴胡和解少阳，治寒热往来。</span></li>
+<li><span class="qtext">4. 治疗燥热伤肺，咳嗽者</span><span class="ans"><b>B</b>　桑叶</span><span class="why">桑叶清肺润燥、止咳。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">白豆蔻<span class="tag t-hou">后下</span></div><p>含挥发油，芳香化湿之力在油。后下 5 分钟。</p></div>
+<div class="herb"><div class="n">鹿角胶<span class="tag t-yang">烊化</span></div><p>胶类。开水或黄酒隔水炖化，兑入药液服。</p></div>
+<div class="herb"><div class="n">牡蛎<span class="tag t-xian">先煎</span></div><p>贝壳类，质坚难溶。打碎先煎 20～30 分钟，再下他药。</p></div>
+<div class="herb"><div class="n">金钱草<span class="tag t-chang">常煎</span></div><p>一般饮片，无特殊煎法。冷水浸泡 30 分钟后常规煎煮。</p></div>
+</div>
+</section>
+<section class="card" id="p4">
+<div class="paper-head"><span class="no">PAPER 04</span><h2>试卷四</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 柴胡具有的功效是</span><span class="ans"><b>E</b>　疏肝解郁</span><span class="why">柴胡疏肝解郁、升阳举陷、退热截疟。</span></li>
+<li><span class="qtext">2. 桑叶具有的功效是</span><span class="ans"><b>D</b>　清肝明目</span><span class="why">桑叶疏散风热、清肺润燥、清肝明目、平肝。</span></li>
+<li><span class="qtext">3. 蝉蜕具有的功效是</span><span class="ans"><b>B</b>　息风止痉</span><span class="why">蝉蜕疏散风热、利咽透疹、明目退翳、息风止痉。</span></li>
+<li><span class="qtext">4. 薄荷具有的功效是</span><span class="ans"><b>A</b>　清利头目</span><span class="why">薄荷疏散风热、清利头目、利咽透疹、疏肝行气。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">石决明<span class="tag t-xian">先煎</span></div><p>贝壳类，质重难溶。打碎先煎 30 分钟。</p></div>
+<div class="herb"><div class="n">辛夷<span class="tag t-bao">包煎</span></div><p>表面密被绒毛，直接煎服易刺激咽喉作咳。布包后入煎。</p></div>
+<div class="herb"><div class="n">竹沥<span class="tag t-chong">冲服</span></div><p>鲜竹火烤沥出的液汁，不宜入煎。兑入药液或温开水冲服。</p></div>
+<div class="herb"><div class="n">鹿茸<span class="tag t-ling">另煎</span></div><p>贵重细料。另器单独煎（或隔水炖）1～2 小时取汁兑服；亦可研末冲服，每次 1～2 g。</p></div>
+</div>
+</section>
+<section class="card" id="p5">
+<div class="paper-head"><span class="no">PAPER 05</span><h2>试卷五</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 清热止呕，治疗胃热呕逆的药物是</span><span class="ans"><b>D</b>　芦根</span><span class="why">芦根清热生津、除烦止呕。</span></li>
+<li><span class="qtext">2. 滋阴润燥，治疗阴虚肺燥咳嗽的药物是</span><span class="ans"><b>A</b>　知母</span><span class="why">知母清热泻火、滋阴润燥。</span></li>
+<li><span class="qtext">3. 清热泄火，用于胃热牙龈肿痛的药物是</span><span class="ans"><b>B</b>　石膏</span><span class="why">石膏清胃泻火，为治胃火牙痛要药。</span></li>
+<li><span class="qtext">4. 泄火除烦，用于心烦郁闷、燥扰不宁的药物是</span><span class="ans"><b>C</b>　栀子</span><span class="why">栀子泻火除烦、清热利湿、凉血解毒。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">滑石粉<span class="tag t-bao">包煎</span></div><p>矿物细粉，易漂浮、糊锅、刺激咽喉。布包后煎。</p></div>
+<div class="herb"><div class="n">玉米须<span class="tag t-dai">煎汤代水</span></div><p>用量宜大（30～60 g），可煎汤代水；量小时常规煎服也可。</p></div>
+<div class="herb"><div class="n">番泻叶<span class="tag t-pao">泡服</span></div><p>蒽醌类成分久煎泻下力减、刺激性增。开水泡服，或后下 5 分钟。</p></div>
+<div class="herb"><div class="n">乌头<span class="tag t-xian">先煎</span></div><p>与川乌同法。有毒，须先煎久煎（0.5～1 小时以上）至无麻舌感，减毒后方可与他药同煎。</p></div>
+</div>
+</section>
+<section class="card" id="p6">
+<div class="paper-head"><span class="no">PAPER 06</span><h2>试卷六</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 疏散风热、清热解毒，治疗热毒痢疾的药物是</span><span class="ans"><b>C</b>　金银花</span><span class="why">金银花清热解毒、疏散风热，兼治热毒血痢。</span></li>
+<li><span class="qtext">2. 被誉为“疮家圣药”的药物是</span><span class="ans"><b>D</b>　连翘</span><span class="why">连翘清热解毒、消肿散结，素有疮家圣药之称。</span></li>
+<li><span class="qtext">3. 治疗肝阳上亢、眩晕头痛的药物是</span><span class="ans"><b>A</b>　菊花</span><span class="why">菊花平肝明目，治肝阳上亢眩晕头痛。</span></li>
+<li><span class="qtext">4. 疏散风热、凉润肺燥，治疗燥热咳嗽的药物是</span><span class="ans"><b>B</b>　桑叶</span><span class="why">桑叶清肺润燥止咳。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">蜂蜜<span class="tag t-chong">冲服</span></div><p>不与他药同煎。药液煎成后兑入搅匀服，或单用温开水冲服。</p></div>
+<div class="herb"><div class="n">檀香<span class="tag t-hou">后下</span></div><p>含挥发油，后下 5 分钟。</p></div>
+<div class="herb"><div class="n">龙骨<span class="tag t-xian">先煎</span></div><p>矿物类，质重。先煎 30 分钟。</p></div>
+<div class="herb"><div class="n">旋复花<span class="tag t-bao">包煎</span></div><p>有绒毛，易刺激咽喉作咳。布包煎。</p></div>
+</div>
+</section>
+<section class="card" id="p7">
+<div class="paper-head"><span class="no">PAPER 07</span><h2>试卷七</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 治疗温病气分实热证，壮热、烦渴、脉洪大</span><span class="ans"><b>A</b>　石膏</span><span class="why">石膏为清气分实热要药，白虎汤君药。</span></li>
+<li><span class="qtext">2. 治疗温病热盛伤津，口干舌燥</span><span class="ans"><b>C</b>　天花粉</span><span class="why">天花粉清热泻火、生津止渴。</span></li>
+<li><span class="qtext">3. 治疗肺热咳嗽</span><span class="ans"><b>A</b>　黄芩</span><span class="why">黄芩善清肺火，治肺热咳嗽。</span></li>
+<li><span class="qtext">4. 治疗胃热呕吐</span><span class="ans"><b>C</b>　黄连</span><span class="why">黄连清胃泻火，治胃热呕吐。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">砂仁<span class="tag t-hou">后下</span></div><p>含挥发油，后下 5 分钟，久煎则行气化湿之力大减。</p></div>
+<div class="herb"><div class="n">人参<span class="tag t-ling">另煎</span></div><p>贵重药。另器文火另炖 2～3 小时，取汁兑入药液；亦可研末冲服。</p></div>
+<div class="herb"><div class="n">磁石<span class="tag t-xian">先煎</span></div><p>矿石类，质重难溶。先煎 30 分钟。</p></div>
+<div class="herb"><div class="n">蒲黄<span class="tag t-bao">包煎</span></div><p>花粉类，质轻易浮、糊锅、呛喉。布包煎。</p></div>
+</div>
+</section>
+<section class="card" id="p8">
+<div class="paper-head"><span class="no">PAPER 08</span><h2>试卷八</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 退虚热、解毒，治疗瘰疬痰核的药物是</span><span class="ans"><b>B</b>　玄参</span><span class="why">玄参清热凉血、滋阴降火、解毒散结。</span></li>
+<li><span class="qtext">2. 退虚热、燥湿，治疗湿热黄疸的药物是</span><span class="ans"><b>A</b>　黄柏</span><span class="why">黄柏清热燥湿、退虚热，善清下焦湿热。</span></li>
+<li><span class="qtext">3. 退虚热，治疗肠痈腹痛的药物是</span><span class="ans"><b>D</b>　牡丹皮</span><span class="why">牡丹皮清热凉血、活血消痈，治肠痈。</span></li>
+<li><span class="qtext">4. 退虚热，治疗温病气分壮热烦渴的药物是</span><span class="ans"><b>C</b>　知母</span><span class="why">知母清热泻火、滋阴润燥，配石膏清气分热。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">葶苈子<span class="tag t-bao">包煎</span></div><p>细小种子，易漂浮糊锅。布包煎。</p></div>
+<div class="herb"><div class="n">甘草<span class="tag t-chang">常煎</span></div><p>无特殊煎法。注意不宜与海藻、大戟、甘遂、芫花同用。</p></div>
+<div class="herb"><div class="n">大黄<span class="tag t-hou">后下</span></div><p>泻下成分久煎被破坏。取攻下时于他药煎好前 5～10 分钟投入；若欲缓和泻下，则与他药同煎久煎。</p></div>
+<div class="herb"><div class="n">丝瓜络<span class="tag t-chang">常煎</span></div><p>无特殊煎法，常规煎煮。</p></div>
+</div>
+</section>
+<section class="card" id="p9">
+<div class="paper-head"><span class="no">PAPER 09</span><h2>试卷九</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 治疗肝胆实热，胁痛、口苦</span><span class="ans"><b>A</b>　龙胆</span><span class="why">龙胆清泻肝胆实火。</span></li>
+<li><span class="qtext">2. 治疗肠胃湿热，腹泻、痢疾</span><span class="ans"><b>B</b>　黄连</span><span class="why">黄连清热燥湿，为治湿热泻痢要药。</span></li>
+<li><span class="qtext">3. 治疗外感风寒之眉棱骨痛</span><span class="ans"><b>A</b>　白芷</span><span class="why">白芷善治阳明头痛、眉棱骨痛。</span></li>
+<li><span class="qtext">4. 治疗外感风寒之巅顶头痛</span><span class="ans"><b>C</b>　藁本</span><span class="why">藁本善治巅顶头痛。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">阿胶<span class="tag t-yang">烊化</span></div><p>胶质黏腻，同煎易粘锅焦化并粘附他药。单用开水或黄酒隔水炖化，兑入煎好的药液中服。</p></div>
+<div class="herb"><div class="n">车前子<span class="tag t-bao">包煎</span></div><p>细小种子且含黏液质，易粘锅、使药液黏稠。布包煎。</p></div>
+<div class="herb"><div class="n">附片<span class="tag t-xian">先煎</span></div><p>附子炮制品，有毒。先煎 0.5～1 小时至口尝无麻舌感。</p></div>
+<div class="herb"><div class="n">砂仁<span class="tag t-hou">后下</span></div><p>含挥发油，后下 5 分钟，久煎则行气化湿之力大减。</p></div>
+</div>
+</section>
+<section class="card" id="p10">
+<div class="paper-head"><span class="no">PAPER 10</span><h2>试卷十</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 大黄的主治病证是</span><span class="ans"><b>B</b>　热积便秘</span><span class="why">大黄苦寒攻下，治热结便秘。</span></li>
+<li><span class="qtext">2. 巴豆霜的主治病证是</span><span class="ans"><b>A</b>　寒积便秘</span><span class="why">巴豆辛热峻下，治寒积便秘。</span></li>
+<li><span class="qtext">3. 郁李仁的主治病症是</span><span class="ans"><b>D</b>　肠燥便秘</span><span class="why">郁李仁润肠通便。</span></li>
+<li><span class="qtext">4. 牵牛子的主治病症是</span><span class="ans"><b>E</b>　虫积便秘</span><span class="why">牵牛子泻下逐水、去积杀虫。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">西洋参<span class="tag t-ling">另煎</span></div><p>贵重药。另炖取汁兑服；亦可研末冲服。</p></div>
+<div class="herb"><div class="n">鳖甲<span class="tag t-xian">先煎</span></div><p>甲壳类，质坚。打碎先煎 30 分钟（醋淬后更易煎出）。</p></div>
+<div class="herb"><div class="n">薄荷<span class="tag t-hou">后下</span></div><p>含挥发油（薄荷脑、薄荷酮），久煎则挥发失效。其他药煎好前 5～10 分钟投入，稍煎即可；亦可单包后入。</p></div>
+<div class="herb"><div class="n">灶心土<span class="tag t-dai">煎汤代水</span></div><p>土类药。先煎 30 分钟，沉淀取上清液，再以清液代水煎他药。</p></div>
+</div>
+</section>
+<section class="card" id="p11">
+<div class="paper-head"><span class="no">PAPER 11</span><h2>试卷十一</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 具有祛风湿、治骨鲠功效的药物是</span><span class="ans"><b>A</b>　威灵仙</span><span class="why">威灵仙祛风湿、通络止痛、治骨鲠。</span></li>
+<li><span class="qtext">2. 具有祛风湿、退虚热功效的药物是</span><span class="ans"><b>B</b>　秦艽</span><span class="why">秦艽祛风湿、退虚热、止痹痛。</span></li>
+<li><span class="qtext">3. 具有祛风湿、息风定惊功效的药物是</span><span class="ans"><b>D</b>　蕲蛇</span><span class="why">蕲蛇祛风通络、止痉定惊。</span></li>
+<li><span class="qtext">4. 具有祛风湿、和胃化湿功效的药物是</span><span class="ans"><b>E</b>　木瓜</span><span class="why">木瓜舒筋活络、和胃化湿。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">番泻叶<span class="tag t-pao">泡服</span></div><p>蒽醌类成分久煎泻下力减、刺激性增。开水泡服，或后下 5 分钟。</p></div>
+<div class="herb"><div class="n">芒硝<span class="tag t-chong">冲服</span></div><p>易溶于水，煎煮则失水失效。药液煎成后溶入（或开水溶化）服。</p></div>
+<div class="herb"><div class="n">鹿茸<span class="tag t-ling">另煎</span></div><p>贵重细料。另器单独煎（或隔水炖）1～2 小时取汁兑服；亦可研末冲服，每次 1～2 g。</p></div>
+<div class="herb"><div class="n">海金沙<span class="tag t-bao">包煎</span></div><p>孢子类，极细易浮、糊锅、呛喉。布包煎。</p></div>
+</div>
+</section>
+<section class="card" id="p12">
+<div class="paper-head"><span class="no">PAPER 12</span><h2>试卷十二</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 具有燥湿健脾功效的药物是</span><span class="ans"><b>E</b>　苍术</span><span class="why">苍术燥湿健脾、祛风散寒。</span></li>
+<li><span class="qtext">2. 具有燥湿行气功效的药物是</span><span class="ans"><b>D</b>　厚朴</span><span class="why">厚朴燥湿行气、消积平喘。</span></li>
+<li><span class="qtext">3. 具有化湿、止呕、解暑功效的药物是</span><span class="ans"><b>A</b>　藿香</span><span class="why">藿香化湿、止呕、解暑。</span></li>
+<li><span class="qtext">4. 具有化湿行气、温中止呕功效的药物是</span><span class="ans"><b>C</b>　豆蔻</span><span class="why">白豆蔻化湿行气、温中止呕。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">代赭石<span class="tag t-xian">先煎</span></div><p>矿石类。打碎先煎 30 分钟。</p></div>
+<div class="herb"><div class="n">大黄<span class="tag t-hou">后下</span></div><p>泻下成分久煎被破坏。取攻下时于他药煎好前 5～10 分钟投入；若欲缓和泻下，则与他药同煎久煎。</p></div>
+<div class="herb"><div class="n">虫草<span class="tag t-ling">另煎</span></div><p>贵重药。另煎取汁兑服，或研末冲服，亦可与鸡、鸭炖服。</p></div>
+<div class="herb"><div class="n">胖大海<span class="tag t-pao">泡服</span></div><p>开水泡服；煎服时后下，久煎易糊、失效。</p></div>
+</div>
+</section>
+<section class="card" id="p13">
+<div class="paper-head"><span class="no">PAPER 13</span><h2>试卷十三</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 具有利水通淋、止咳功效的药物是</span><span class="ans"><b>C</b>　石韦</span><span class="why">石韦利水通淋、清肺止咳。</span></li>
+<li><span class="qtext">2. 具有利水通淋、退黄功效的药物是</span><span class="ans"><b>B</b>　金钱草</span><span class="why">金钱草利湿退黄、利尿通淋。</span></li>
+<li><span class="qtext">3. 具有利水通淋、通乳功效的药物是</span><span class="ans"><b>A</b>　木通</span><span class="why">木通利尿通淋、通经下乳。</span></li>
+<li><span class="qtext">4. 具有清热利湿、止痒功效的药物是</span><span class="ans"><b>D</b>　地肤子</span><span class="why">地肤子清热利湿、祛风止痒。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">海金沙<span class="tag t-bao">包煎</span></div><p>孢子类，极细易浮、糊锅、呛喉。布包煎。</p></div>
+<div class="herb"><div class="n">珍珠母<span class="tag t-xian">先煎</span></div><p>贝壳类。打碎先煎 30 分钟。</p></div>
+<div class="herb"><div class="n">甘草<span class="tag t-chang">常煎</span></div><p>无特殊煎法。注意不宜与海藻、大戟、甘遂、芫花同用。</p></div>
+<div class="herb"><div class="n">钩藤<span class="tag t-hou">后下</span></div><p>降压成分久煎易破坏。后下煎 10～15 分钟，不超过 20 分钟。</p></div>
+</div>
+</section>
+<section class="card" id="p14">
+<div class="paper-head"><span class="no">PAPER 14</span><h2>试卷十四</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 善于治疗砂淋、石淋的药物是</span><span class="ans"><b>C</b>　金钱草</span><span class="why">金钱草善消结石。</span></li>
+<li><span class="qtext">2. 善于治疗膏淋的药物是</span><span class="ans"><b>D</b>　萆薢</span><span class="why">萆薢利湿浊，为治膏淋要药。</span></li>
+<li><span class="qtext">3. 治疗血淋尿血，应选用的药物是</span><span class="ans"><b>B</b>　石韦</span><span class="why">石韦凉血止血、利尿通淋。</span></li>
+<li><span class="qtext">4. 治疗湿热黄疸，应首选的药物是</span><span class="ans"><b>E</b>　茵陈</span><span class="why">茵陈为治黄疸要药。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">鹿角胶<span class="tag t-yang">烊化</span></div><p>胶类。开水或黄酒隔水炖化，兑入药液服。</p></div>
+<div class="herb"><div class="n">木香<span class="tag t-hou">后下</span></div><p>含挥发油，后下 5 分钟。</p></div>
+<div class="herb"><div class="n">瓦楞子<span class="tag t-xian">先煎</span></div><p>贝壳类。打碎先煎 30 分钟。</p></div>
+<div class="herb"><div class="n">麻黄<span class="tag t-chang">常煎</span></div><p>常规煎煮（古法先煎去上沫，沫令人烦）。</p></div>
+</div>
+</section>
+<section class="card" id="p15">
+<div class="paper-head"><span class="no">PAPER 15</span><h2>试卷十五</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 具有回阳救逆、补火助阳功效的药物</span><span class="ans"><b>A</b>　附子</span><span class="why">附子回阳救逆、补火助阳、散寒止痛。</span></li>
+<li><span class="qtext">2. 具有温中回阳、温肺化饮功效的药物是</span><span class="ans"><b>C</b>　干姜</span><span class="why">干姜温中散寒、回阳通脉、温肺化饮。</span></li>
+<li><span class="qtext">3. 具有补火助阳、温通经脉功效的药物是</span><span class="ans"><b>B</b>　肉桂</span><span class="why">肉桂补火助阳、散寒止痛、温通经脉。</span></li>
+<li><span class="qtext">4. 具有散寒止痛、疏肝下气功效的药物是</span><span class="ans"><b>D</b>　吴茱萸</span><span class="why">吴茱萸散寒止痛、疏肝下气、燥湿。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">大黄<span class="tag t-hou">后下</span></div><p>泻下成分久煎被破坏。取攻下时于他药煎好前 5～10 分钟投入；若欲缓和泻下，则与他药同煎久煎。</p></div>
+<div class="herb"><div class="n">芒硝<span class="tag t-chong">冲服</span></div><p>易溶于水，煎煮则失水失效。药液煎成后溶入（或开水溶化）服。</p></div>
+<div class="herb"><div class="n">五灵脂<span class="tag t-bao">包煎</span></div><p>动物粪便且含树脂，包煎可防浑浊、糊锅。</p></div>
+<div class="herb"><div class="n">龟板<span class="tag t-xian">先煎</span></div><p>甲壳类。打碎先煎 30 分钟。</p></div>
+</div>
+</section>
+<section class="card" id="p16">
+<div class="paper-head"><span class="no">PAPER 16</span><h2>试卷十六</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 具有温中止痛、杀虫功效的药物是</span><span class="ans"><b>B</b>　花椒</span><span class="why">花椒温中止痛、杀虫止痒。</span></li>
+<li><span class="qtext">2. 具有散寒止痛、温肺化饮功效的药物是</span><span class="ans"><b>A</b>　细辛</span><span class="why">细辛解表散寒、祛风止痛、温肺化饮。</span></li>
+<li><span class="qtext">3. 具有温中降逆、温肾助阳功效的药物是</span><span class="ans"><b>C</b>　丁香</span><span class="why">丁香温中降逆、散寒止痛、温肾助阳。</span></li>
+<li><span class="qtext">4. 具有散寒止痛、理气和胃功效的药物是</span><span class="ans"><b>D</b>　小茴香</span><span class="why">小茴香散寒止痛、理气和胃。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">桂枝<span class="tag t-chang">常煎</span></div><p>无特殊煎法，常规煎煮；含挥发油，不宜久煎。</p></div>
+<div class="herb"><div class="n">羚羊角<span class="tag t-ling">另煎</span></div><p>贵重。另煎 2～3 小时取汁兑服；或锉末冲服 0.3～0.6 g，或磨汁服。</p></div>
+<div class="herb"><div class="n">蜂蜜<span class="tag t-chong">冲服</span></div><p>不与他药同煎。药液煎成后兑入搅匀服，或单用温开水冲服。</p></div>
+<div class="herb"><div class="n">玉米须<span class="tag t-dai">煎汤代水</span></div><p>用量宜大（30～60 g），可煎汤代水；量小时常规煎服也可。</p></div>
+</div>
+</section>
+<section class="card" id="p17">
+<div class="paper-head"><span class="no">PAPER 17</span><h2>试卷十七</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 善于疏肝胆气滞的药物是</span><span class="ans"><b>B</b>　青皮</span><span class="why">青皮疏肝破气、消积化滞。</span></li>
+<li><span class="qtext">2. 善于行脾胃气滞的药物是</span><span class="ans"><b>A</b>　陈皮</span><span class="why">陈皮理气健脾、燥湿化痰。</span></li>
+<li><span class="qtext">3. 具有行气止痛、纳气平喘功效的药物是</span><span class="ans"><b>D</b>　沉香</span><span class="why">沉香行气止痛、温中止呕、纳气平喘。</span></li>
+<li><span class="qtext">4. 具有行气疏肝、调经止痛功效的药物是</span><span class="ans"><b>C</b>　香附</span><span class="why">香附疏肝解郁、调经止痛，为气病之总司。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">人参<span class="tag t-ling">另煎</span></div><p>贵重药。另器文火另炖 2～3 小时，取汁兑入药液；亦可研末冲服。</p></div>
+<div class="herb"><div class="n">竹沥<span class="tag t-chong">冲服</span></div><p>鲜竹火烤沥出的液汁，不宜入煎。兑入药液或温开水冲服。</p></div>
+<div class="herb"><div class="n">葶苈子<span class="tag t-bao">包煎</span></div><p>细小种子，易漂浮糊锅。布包煎。</p></div>
+<div class="herb"><div class="n">大黄（缓攻下）<span class="tag t-chang">同煎</span></div><p>原卷意为“缓和攻下”。欲缓其泻下，不后下，与他药同煎久煎即可。</p></div>
+</div>
+</section>
+<section class="card" id="p18">
+<div class="paper-head"><span class="no">PAPER 18</span><h2>试卷十八</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 食积兼外感表证，应选用的药物是</span><span class="ans"><b>B</b>　神曲</span><span class="why">神曲消食和胃，兼能解表。</span></li>
+<li><span class="qtext">2. 食积兼痰多咳喘，应选用的药物是</span><span class="ans"><b>C</b>　莱菔子</span><span class="why">莱菔子消食除胀、降气化痰。</span></li>
+<li><span class="qtext">3. 食积兼肝郁气滞，应选用的药物是</span><span class="ans"><b>D</b>　麦芽</span><span class="why">麦芽消食健胃、疏肝、回乳。</span></li>
+<li><span class="qtext">4. 食积兼瘀血痛经，应选用的药物是</span><span class="ans"><b>A</b>　山楂</span><span class="why">山楂消食化积、活血散瘀。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">滑石粉<span class="tag t-bao">包煎</span></div><p>矿物细粉，易漂浮、糊锅、刺激咽喉。布包后煎。</p></div>
+<div class="herb"><div class="n">寒水石<span class="tag t-xian">先煎</span></div><p>矿物类。打碎先煎 30 分钟。</p></div>
+<div class="herb"><div class="n">大黄<span class="tag t-hou">后下</span></div><p>泻下成分久煎被破坏。取攻下时于他药煎好前 5～10 分钟投入；若欲缓和泻下，则与他药同煎久煎。</p></div>
+<div class="herb"><div class="n">灶心土<span class="tag t-dai">煎汤代水</span></div><p>土类药。先煎 30 分钟，沉淀取上清液，再以清液代水煎他药。</p></div>
+</div>
+</section>
+<section class="card" id="p19">
+<div class="paper-head"><span class="no">PAPER 19</span><h2>试卷十九</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 地榆具有的功效是</span><span class="ans"><b>A</b>　凉血止血</span><span class="why">地榆凉血止血、解毒敛疮。</span></li>
+<li><span class="qtext">2. 艾叶具有的功效是</span><span class="ans"><b>D</b>　温经止血</span><span class="why">艾叶温经止血、散寒调经、安胎。</span></li>
+<li><span class="qtext">3. 白及具有的功效是</span><span class="ans"><b>B</b>　收敛止血</span><span class="why">白及收敛止血、消肿生肌。</span></li>
+<li><span class="qtext">4. 三七具有的功效是</span><span class="ans"><b>C</b>　化瘀止血</span><span class="why">三七化瘀止血、活血定痛。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">鹿茸<span class="tag t-ling">另煎</span></div><p>贵重细料。另器单独煎（或隔水炖）1～2 小时取汁兑服；亦可研末冲服，每次 1～2 g。</p></div>
+<div class="herb"><div class="n">蒲黄<span class="tag t-bao">包煎</span></div><p>花粉类，质轻易浮、糊锅、呛喉。布包煎。</p></div>
+<div class="herb"><div class="n">番泻叶<span class="tag t-pao">泡服</span></div><p>蒽醌类成分久煎泻下力减、刺激性增。开水泡服，或后下 5 分钟。</p></div>
+<div class="herb"><div class="n">龟甲<span class="tag t-xian">先煎</span></div><p>甲壳类。打碎先煎 30 分钟。</p></div>
+</div>
+</section>
+<section class="card" id="p20">
+<div class="paper-head"><span class="no">PAPER 20</span><h2>试卷二十</h2></div>
+<h3 class="q">二、选择题（每空 5 分，共 20 分）</h3>
+<ul class="opts">
+<li><span class="qtext">1. 丹参的功效是</span><span class="ans"><b>D</b>　活血调经，祛瘀止痛，凉血消痈，除烦安神</span><span class="why">丹参通行血脉、祛瘀止痛，兼凉血消痈、清心安神。</span></li>
+<li><span class="qtext">2. 乳香的功效是</span><span class="ans"><b>C</b>　活血行气，止痛，消肿生肌</span><span class="why">乳香辛散温通，活血行气、消肿生肌。</span></li>
+<li><span class="qtext">3. 郁金的功效是</span><span class="ans"><b>B</b>　活血止痛，行气解郁，清心凉血，利胆退黄</span><span class="why">郁金行气解郁、清心凉血、利胆退黄。</span></li>
+<li><span class="qtext">4. 川芎的功效是</span><span class="ans"><b>A</b>　活血行气，祛风止痛</span><span class="why">川芎为血中之气药，活血行气、祛风止痛。</span></li>
+</ul>
+<h3 class="q">三、中药煎煮（50 分）</h3>
+<div class="herbs">
+<div class="herb"><div class="n">龟角胶<span class="tag t-yang">烊化</span></div><p>疑为鹿角胶／龟甲胶之误，胶类均需烊化：开水或黄酒炖化后兑入药液。</p></div>
+<div class="herb"><div class="n">海金沙<span class="tag t-bao">包煎</span></div><p>孢子类，极细易浮、糊锅、呛喉。布包煎。</p></div>
+<div class="herb"><div class="n">杏仁<span class="tag t-hou">后下</span></div><p>含苦杏仁苷，久煎易使有效成分破坏。后下 5～10 分钟。</p></div>
+<div class="herb"><div class="n">三七<span class="tag t-chong">冲服</span></div><p>多研末冲服（每次 1～3 g，止血力更强）；入煎剂亦可与群药同煎。</p></div>
+</div>
+</section>
+<footer>共 20 份试卷。选择题答案字母依原卷选项顺序；第三题四味药按原卷排列。</footer>
+</div>
+</body>
+</html>
